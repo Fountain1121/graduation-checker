@@ -110,3 +110,15 @@ h3{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mu
   .avg{background:#f3f6ff}.gpa-text span{color:#334a8c}.track{stroke:#dbe4ff}
   .bar{background:#e4eaff}.letter{background:#e4eaff;color:#0b1b4a}
 }
+
+/* Resit card */
+.resit{margin:18px clamp(24px,5vw,38px) 0;padding:20px 22px;border-radius:20px;border:1px solid rgba(147,197,253,.4);background:linear-gradient(135deg,rgba(59,130,246,.28),rgba(29,78,216,.18));display:grid;gap:14px}
+.resit .kicker{color:var(--ice)}
+.resit h4{font-family:var(--serif);font-size:1.5rem;font-weight:700;line-height:1.15;margin:2px 0 8px}
+.resit ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.resit li{font-size:.84rem;padding:5px 12px;border-radius:99px;background:rgba(253,164,175,.16);color:#ffe4e8;border:1px solid rgba(253,164,175,.3)}
+.resit-btn{justify-self:start;text-decoration:none;color:#06143a;font-weight:600;padding:13px 22px;border-radius:14px;background:linear-gradient(110deg,#e0f2fe,#93c5fd);box-shadow:0 10px 26px rgba(14,60,160,.5);transition:.2s}
+.resit-btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.resit-soon{font-size:.9rem;color:#d3e0ff}
+.tag{font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:rgba(253,164,175,.2);color:var(--bad)}
+@media print{.resit{display:none}}

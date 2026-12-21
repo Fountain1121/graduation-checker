@@ -6,6 +6,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -46,6 +47,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -86,6 +88,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -126,6 +129,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 82.5,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -166,6 +170,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 86.4,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -206,6 +211,7 @@
     "reason": "",
     "gpa": 3.9,
     "average": 86.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -246,6 +252,7 @@
     "reason": "",
     "gpa": 3.7,
     "average": 79.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -286,6 +293,7 @@
     "reason": "",
     "gpa": 3.9,
     "average": 83.8,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -326,6 +334,7 @@
     "reason": "",
     "gpa": 3.9,
     "average": 84.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -366,6 +375,7 @@
     "reason": "",
     "gpa": 3.3,
     "average": 76.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -406,6 +416,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 82.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -446,6 +457,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 80.2,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -486,6 +498,7 @@
     "reason": "",
     "gpa": 4,
     "average": 83.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -526,6 +539,7 @@
     "reason": "",
     "gpa": 3.6,
     "average": 79.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -566,6 +580,7 @@
     "reason": "",
     "gpa": 3.2,
     "average": 73.8,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -606,6 +621,7 @@
     "reason": "",
     "gpa": 3.4,
     "average": 78.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -646,6 +662,7 @@
     "reason": "",
     "gpa": 3.4,
     "average": 78.5,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -686,6 +703,7 @@
     "reason": "",
     "gpa": 3.4,
     "average": 79,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -726,6 +744,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 83.6,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -766,6 +785,7 @@
     "reason": "",
     "gpa": 3.9,
     "average": 84.2,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -806,6 +826,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 82.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -846,6 +867,7 @@
     "reason": "",
     "gpa": 3.6,
     "average": 79.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -886,6 +908,7 @@
     "reason": "",
     "gpa": 3.4,
     "average": 75.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -926,6 +949,7 @@
     "reason": "",
     "gpa": 3.7,
     "average": 79.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -966,6 +990,7 @@
     "reason": "",
     "gpa": 2.7,
     "average": 67.7,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1006,6 +1031,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 83.5,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1046,6 +1072,7 @@
     "reason": "",
     "gpa": 3.5,
     "average": 79.6,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1086,6 +1113,7 @@
     "reason": "",
     "gpa": 3.4,
     "average": 78.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1126,6 +1154,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 82.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1166,6 +1195,7 @@
     "reason": "",
     "gpa": 3.1,
     "average": 73.2,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1206,6 +1236,7 @@
     "reason": "",
     "gpa": 3.6,
     "average": 79.8,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1246,6 +1277,7 @@
     "reason": "",
     "gpa": 3.2,
     "average": 74.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1286,6 +1318,7 @@
     "reason": "",
     "gpa": 3.8,
     "average": 86.8,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1326,6 +1359,7 @@
     "reason": "",
     "gpa": 3.1,
     "average": 74.2,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1366,6 +1400,7 @@
     "reason": "",
     "gpa": 3.5,
     "average": 78.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1406,6 +1441,7 @@
     "reason": "",
     "gpa": 3.6,
     "average": 81.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1446,6 +1482,7 @@
     "reason": "",
     "gpa": 3.1,
     "average": 73.2,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1486,6 +1523,7 @@
     "reason": "",
     "gpa": 3.2,
     "average": 75,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1526,6 +1564,7 @@
     "reason": "",
     "gpa": 2.5,
     "average": 67.5,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1566,6 +1605,7 @@
     "reason": "",
     "gpa": 3.6,
     "average": 80.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1606,6 +1646,7 @@
     "reason": "",
     "gpa": 2.9,
     "average": 72.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1646,6 +1687,7 @@
     "reason": "",
     "gpa": 3.4,
     "average": 79.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1686,6 +1728,7 @@
     "reason": "",
     "gpa": 2.8,
     "average": 70.4,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1726,6 +1769,7 @@
     "reason": "",
     "gpa": 2.8,
     "average": 70.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1766,6 +1810,7 @@
     "reason": "",
     "gpa": 2.7,
     "average": 71,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1806,6 +1851,7 @@
     "reason": "",
     "gpa": 3.2,
     "average": 76.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1846,6 +1892,7 @@
     "reason": "",
     "gpa": 2.7,
     "average": 68,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1886,6 +1933,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 2.8,
     "average": 69.5,
+    "resits": [
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1926,6 +1976,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1966,6 +2017,7 @@
     "reason": "",
     "gpa": 2.5,
     "average": 67.3,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2006,6 +2058,7 @@
     "reason": "",
     "gpa": 2.3,
     "average": 65.6,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2046,6 +2099,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 2.4,
     "average": 67.7,
+    "resits": [
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2086,6 +2142,7 @@
     "reason": "",
     "gpa": 3,
     "average": 72.8,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2126,6 +2183,7 @@
     "reason": "",
     "gpa": 3.5,
     "average": 81.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2166,6 +2224,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 2.3,
     "average": 66.1,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2206,6 +2267,7 @@
     "reason": "",
     "gpa": 2.1,
     "average": 64,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2246,6 +2308,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2286,6 +2349,7 @@
     "reason": "",
     "gpa": 3.2,
     "average": 73.1,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2326,6 +2390,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 2.3,
     "average": 64.8,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2366,6 +2433,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 2.1,
     "average": 64,
+    "resits": [
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2406,6 +2476,7 @@
     "reason": "",
     "gpa": 2.4,
     "average": 65,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2446,6 +2517,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 2.1,
     "average": 63.2,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2486,6 +2560,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 2.1,
     "average": 63.1,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2526,6 +2603,7 @@
     "reason": "",
     "gpa": 2.1,
     "average": 62.9,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2566,6 +2644,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2606,6 +2685,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2646,6 +2726,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 1.8,
     "average": 60.2,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2686,6 +2769,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2726,6 +2810,10 @@
     "reason": "2 subjects below the 50% pass mark",
     "gpa": 1.6,
     "average": 58.4,
+    "resits": [
+      "Now That You Are Born Again",
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2766,6 +2854,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2806,6 +2895,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2846,6 +2936,10 @@
     "reason": "2 subjects below the 50% pass mark",
     "gpa": 1.5,
     "average": 57.1,
+    "resits": [
+      "Vision & Emphasis of LCC",
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2886,6 +2980,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2926,6 +3021,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2966,6 +3062,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3006,6 +3103,9 @@
     "reason": "1 subject below the 50% pass mark",
     "gpa": 1.6,
     "average": 56.4,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3046,6 +3146,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3086,6 +3187,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3126,6 +3228,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3166,6 +3269,10 @@
     "reason": "2 subjects below the 50% pass mark",
     "gpa": 1.1,
     "average": 53.7,
+    "resits": [
+      "Now That You Are Born Again",
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3206,6 +3313,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3246,6 +3354,9 @@
     "reason": "1 subject has no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3286,6 +3397,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3326,6 +3438,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3366,6 +3479,10 @@
     "reason": "2 subjects below the 50% pass mark",
     "gpa": 1,
     "average": 50.9,
+    "resits": [
+      "Now That You Are Born Again",
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3406,6 +3523,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3446,6 +3564,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3486,6 +3605,9 @@
     "reason": "1 subject has no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3526,6 +3648,7 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3566,6 +3689,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3606,6 +3730,9 @@
     "reason": "1 subject has no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3646,6 +3773,11 @@
     "reason": "3 subjects below the 50% pass mark",
     "gpa": 0.7,
     "average": 47,
+    "resits": [
+      "Now That You Are Born Again",
+      "Salvation, Grace and Sin",
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3686,6 +3818,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3726,6 +3859,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3766,6 +3900,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3806,6 +3941,11 @@
     "reason": "3 subjects below the 50% pass mark",
     "gpa": 0.6,
     "average": 44.4,
+    "resits": [
+      "Now That You Are Born Again",
+      "Who is Jesus",
+      "Identity of Christ / Scripture Memory"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3846,6 +3986,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3886,6 +4027,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3926,6 +4068,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3966,6 +4109,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4006,6 +4150,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4046,6 +4191,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4086,6 +4232,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4126,6 +4273,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4166,6 +4314,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4206,6 +4355,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4246,6 +4396,9 @@
     "reason": "2 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4286,6 +4439,9 @@
     "reason": "2 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4326,6 +4482,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4366,6 +4523,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4406,6 +4564,9 @@
     "reason": "2 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4446,6 +4607,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4486,6 +4648,7 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4526,6 +4689,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4566,6 +4730,9 @@
     "reason": "2 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4606,6 +4773,11 @@
     "reason": "1 subject has no recorded score, and 3 recorded scores are below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Vision & Emphasis of LCC",
+      "Now That You Are Born Again",
+      "Salvation, Grace and Sin"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4646,6 +4818,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4686,6 +4859,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4726,6 +4900,9 @@
     "reason": "2 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4766,6 +4943,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4806,6 +4984,10 @@
     "reason": "2 subjects have no recorded score, and 2 recorded scores are below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again",
+      "Who is Jesus"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4846,6 +5028,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4886,6 +5069,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4926,6 +5110,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4966,6 +5151,9 @@
     "reason": "3 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5006,6 +5194,9 @@
     "reason": "3 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Vision & Emphasis of LCC"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5046,6 +5237,7 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5086,6 +5278,9 @@
     "reason": "3 subjects have no recorded score, and 1 recorded score is below the pass mark",
     "gpa": null,
     "average": null,
+    "resits": [
+      "Now That You Are Born Again"
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5126,6 +5321,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5166,6 +5362,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5206,6 +5403,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5246,6 +5444,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5286,6 +5485,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5326,6 +5526,7 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5366,6 +5567,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5406,6 +5608,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5446,6 +5649,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5486,6 +5690,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5526,6 +5731,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5566,6 +5772,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5606,6 +5813,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5646,6 +5854,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5686,6 +5895,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5726,6 +5936,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5766,6 +5977,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5806,6 +6018,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5846,6 +6059,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5886,6 +6100,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5926,6 +6141,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5966,6 +6182,7 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
+    "resits": [],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",

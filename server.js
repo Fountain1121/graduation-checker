@@ -9,6 +9,9 @@ const DATA_DIR = path.join(__dirname, 'data');
 const realFile = path.join(DATA_DIR, 'students.json');
 const usingSample = !fs.existsSync(realFile);
 const students = JSON.parse(fs.readFileSync(usingSample ? path.join(DATA_DIR, 'students.sample.json') : realFile, 'utf8'));
+// Resit registration link: set in config.json or via the RESIT_URL environment variable.
+let resitUrl = process.env.RESIT_URL || '';
+try { resitUrl = resitUrl || require('./config.json').resitUrl || ''; } catch {}
 const byId = new Map(students.map((s) => [s.id, s]));
 
 const app = express();
@@ -40,7 +43,9 @@ app.get('/api/result', limiter, (req, res) => {
   if (!/^\d{9}$/.test(id)) return res.status(400).json({ error: 'Please enter your 9-digit student ID.' });
   const student = byId.get(id);
   if (!student) return res.status(404).json({ error: 'We could not find that ID. Check the number and try again.' });
-  res.json(student);
+  // The resit link is only ever sent to students who actually have papers to resit.
+  const hasResit = Array.isArray(student.resits) && student.resits.length > 0;
+  res.json({ ...student, resits: student.resits || [], resitUrl: hasResit ? resitUrl : null });
 });
 
 app.use(express.static(path.join(__dirname, 'public')));

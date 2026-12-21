@@ -84,7 +84,10 @@ const raw = (cell) => {
     const sheetStatus = raw(row.getCell(11));
     if ((sheetStatus === 'Eligible for Graduation') !== (status === 'graduated')) mismatches.push(`${id} ${name}`);
 
-    students.push({ id: String(id), name, status, reason, gpa, average, subjects });
+    // Papers to resit = recorded scores below the pass mark.
+    const resits = done.filter((s) => s.score < PASS_MARK).map((s) => s.subject);
+
+    students.push({ id: String(id), name, status, reason, gpa, average, resits, subjects });
   });
 
   if (mismatches.length) console.warn('WARNING: status differs from the sheet for:', mismatches);
