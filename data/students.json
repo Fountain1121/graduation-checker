@@ -6,7 +6,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -47,7 +68,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -88,7 +126,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -1934,7 +1989,10 @@
     "gpa": 2.8,
     "average": 69.5,
     "resits": [
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -1976,7 +2034,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2100,7 +2163,10 @@
     "gpa": 2.4,
     "average": 67.7,
     "resits": [
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2225,7 +2291,10 @@
     "gpa": 2.3,
     "average": 66.1,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2308,7 +2377,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2391,7 +2465,10 @@
     "gpa": 2.3,
     "average": 64.8,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2434,7 +2511,10 @@
     "gpa": 2.1,
     "average": 64,
     "resits": [
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2518,7 +2598,10 @@
     "gpa": 2.1,
     "average": 63.2,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2561,7 +2644,10 @@
     "gpa": 2.1,
     "average": 63.1,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2644,7 +2730,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2685,7 +2776,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2727,7 +2823,10 @@
     "gpa": 1.8,
     "average": 60.2,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2769,7 +2868,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2811,8 +2915,14 @@
     "gpa": 1.6,
     "average": 58.4,
     "resits": [
-      "Now That You Are Born Again",
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2854,7 +2964,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2895,7 +3010,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -2937,8 +3057,14 @@
     "gpa": 1.5,
     "average": 57.1,
     "resits": [
-      "Vision & Emphasis of LCC",
-      "Now That You Are Born Again"
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "failed"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -2980,7 +3106,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3021,7 +3152,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3062,7 +3198,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3104,7 +3245,10 @@
     "gpa": 1.6,
     "average": 56.4,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -3146,7 +3290,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3187,7 +3336,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3228,7 +3382,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3270,8 +3429,14 @@
     "gpa": 1.1,
     "average": 53.7,
     "resits": [
-      "Now That You Are Born Again",
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -3313,7 +3478,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3355,7 +3529,14 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -3397,7 +3578,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3438,7 +3628,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3480,8 +3675,14 @@
     "gpa": 1,
     "average": 50.9,
     "resits": [
-      "Now That You Are Born Again",
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -3523,7 +3724,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3564,7 +3770,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3606,7 +3817,14 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -3648,7 +3866,12 @@
     "reason": "1 subject has no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3689,7 +3912,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3731,7 +3963,14 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -3774,9 +4013,18 @@
     "gpa": 0.7,
     "average": 47,
     "resits": [
-      "Now That You Are Born Again",
-      "Salvation, Grace and Sin",
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -3818,7 +4066,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3859,7 +4116,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3900,7 +4166,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -3942,9 +4217,18 @@
     "gpa": 0.6,
     "average": 44.4,
     "resits": [
-      "Now That You Are Born Again",
-      "Who is Jesus",
-      "Identity of Christ / Scripture Memory"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "failed"
+      }
     ],
     "subjects": [
       {
@@ -3986,7 +4270,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4027,7 +4320,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4068,7 +4370,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4109,7 +4420,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4150,7 +4470,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4191,7 +4520,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4232,7 +4570,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4273,7 +4620,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4314,7 +4670,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4355,7 +4720,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4397,7 +4771,18 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -4440,7 +4825,18 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -4482,7 +4878,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4523,7 +4928,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4565,7 +4979,18 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -4607,7 +5032,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4648,7 +5082,16 @@
     "reason": "2 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4689,7 +5132,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4731,7 +5187,18 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -4774,9 +5241,22 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Vision & Emphasis of LCC",
-      "Now That You Are Born Again",
-      "Salvation, Grace and Sin"
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "failed"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -4818,7 +5298,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4859,7 +5352,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4901,7 +5407,18 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -4943,7 +5460,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -4985,8 +5515,22 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again",
-      "Who is Jesus"
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "failed"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -5028,7 +5572,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5069,7 +5626,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5110,7 +5680,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5152,7 +5735,22 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -5195,7 +5793,22 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Vision & Emphasis of LCC"
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "failed"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -5237,7 +5850,20 @@
     "reason": "3 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5279,7 +5905,22 @@
     "gpa": null,
     "average": null,
     "resits": [
-      "Now That You Are Born Again"
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "failed"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
     ],
     "subjects": [
       {
@@ -5321,7 +5962,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5362,7 +6020,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5403,7 +6078,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5444,7 +6136,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5485,7 +6194,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5526,7 +6252,24 @@
     "reason": "4 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5567,7 +6310,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5608,7 +6372,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5649,7 +6434,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5690,7 +6496,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5731,7 +6558,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5772,7 +6620,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5813,7 +6682,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5854,7 +6744,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5895,7 +6806,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5936,7 +6868,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -5977,7 +6930,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -6018,7 +6992,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -6059,7 +7054,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -6100,7 +7116,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -6141,7 +7178,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",
@@ -6182,7 +7240,28 @@
     "reason": "5 subjects have no recorded score",
     "gpa": null,
     "average": null,
-    "resits": [],
+    "resits": [
+      {
+        "subject": "Vision & Emphasis of LCC",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Now That You Are Born Again",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Salvation, Grace and Sin",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Who is Jesus",
+        "reason": "no_score"
+      },
+      {
+        "subject": "Identity of Christ / Scripture Memory",
+        "reason": "no_score"
+      }
+    ],
     "subjects": [
       {
         "subject": "Vision & Emphasis of LCC",

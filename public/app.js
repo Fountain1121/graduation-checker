@@ -59,7 +59,7 @@ function render(s) {
   if (resits.length) {
     $('resit-title').textContent = `You have ${resits.length} paper${resits.length > 1 ? 's' : ''} to resit`;
     const rl = $('resit-list'); rl.innerHTML = '';
-    resits.forEach((n) => { const li = document.createElement('li'); li.textContent = n; rl.append(li); });
+    resits.forEach((r) => { const li = document.createElement('li'); li.textContent = r.subject + (r.reason === 'no_score' ? ' · no score recorded' : ' · below 50%'); rl.append(li); });
     const a = $('resit-link');
     a.hidden = !s.resitUrl; $('resit-soon').hidden = !!s.resitUrl;
     if (s.resitUrl) a.href = s.resitUrl;
@@ -78,7 +78,7 @@ function render(s) {
       if (x.score < 50) { l.classList.add('f'); fill.classList.add('low'); }
       requestAnimationFrame(() => requestAnimationFrame(() => { fill.style.width = x.score + '%'; }));
     }
-    if (resits.includes(x.subject)) { const t = document.createElement('span'); t.className = 'tag'; t.textContent = 'Resit'; score.prepend(t); }
+    if (resits.some((r) => r.subject === x.subject)) { const t = document.createElement('span'); t.className = 'tag'; t.textContent = 'Resit'; score.prepend(t); }
     score.append(b, l); li.append(name, score, bar); list.append(li);
   });
 

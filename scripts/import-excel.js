@@ -84,8 +84,10 @@ const raw = (cell) => {
     const sheetStatus = raw(row.getCell(11));
     if ((sheetStatus === 'Eligible for Graduation') !== (status === 'graduated')) mismatches.push(`${id} ${name}`);
 
-    // Papers to resit = recorded scores below the pass mark.
-    const resits = done.filter((s) => s.score < PASS_MARK).map((s) => s.subject);
+    // Papers to resit = recorded scores below the pass mark, plus papers with no recorded score.
+    const resits = subjects
+      .filter((s) => s.score === null || s.score < PASS_MARK)
+      .map((s) => ({ subject: s.subject, reason: s.score === null ? 'no_score' : 'failed' }));
 
     students.push({ id: String(id), name, status, reason, gpa, average, resits, subjects });
   });
